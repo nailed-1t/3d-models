@@ -231,9 +231,7 @@
   "materials": [
    "Material.002"
   ],
-  "textures": [
-   "Plane Base Color.001"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -242,7 +240,7 @@
    3.769
   ],
   "glb_kb": 225,
-  "v": "a7f5c93c"
+  "v": "fc1a88ea"
  },
  {
   "id": "game-assests",
@@ -285,11 +283,7 @@
    "Material.009",
    "Material.010"
   ],
-  "textures": [
-   "Material Base Color",
-   "Material.007 Base Color",
-   "greathammer"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -298,7 +292,7 @@
    7.572
   ],
   "glb_kb": 589,
-  "v": "8cfc39db"
+  "v": "6645d883"
  },
  {
   "id": "katana-man-or-something-demon-slayer",
@@ -322,10 +316,7 @@
    "gold.001",
    "tris"
   ],
-  "textures": [
-   "gold.001 Base Color",
-   "lightning_pattern.png"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -334,7 +325,7 @@
    1.711
   ],
   "glb_kb": 218,
-  "v": "5bb74677"
+  "v": "34357dc1"
  },
  {
   "id": "mage-hat",
@@ -405,14 +396,7 @@
    "Material.006",
    "Material.007"
   ],
-  "textures": [
-   "brown_leather_albedo_4k.jpg",
-   "concrete_floor_worn_001_diff_4k.jpg",
-   "lane A.2",
-   "rust_coarse_01_diff_4k.jpg",
-   "sniper",
-   "velour_velvet_diff_4k.jpg"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -421,7 +405,7 @@
    1.121
   ],
   "glb_kb": 1056,
-  "v": "e15354d3"
+  "v": "b37c274b"
  },
  {
   "id": "tentacle-monster",
@@ -572,9 +556,7 @@
   "materials": [
    "Material.003"
   ],
-  "textures": [
-   "THE HAMMER TEXTURE1.png"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 2,
   "dims": [
@@ -583,7 +565,7 @@
    4.015
   ],
   "glb_kb": 372,
-  "v": "5153244c"
+  "v": "aa8831b1"
  },
  {
   "id": "crossbow",
@@ -646,12 +628,7 @@
    "Material.008",
    "Material.012"
   ],
-  "textures": [
-   "brown_leather_albedo_1k.jpg",
-   "brown_leather_albedo_1k.jpg.002",
-   "plastered_stone_wall_diff_4k.jpg",
-   "wood_table_001_diff_4k.jpg"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 1,
   "dims": [
@@ -660,7 +637,7 @@
    2.317
   ],
   "glb_kb": 2714,
-  "v": "db800a6d"
+  "v": "40a4b97f"
  },
  {
   "id": "mace1",
@@ -725,9 +702,7 @@
   "materials": [
    "HammerTex"
   ],
-  "textures": [
-   "THE HAMMER TEXTURE1.png"
-  ],
+  "textures": [],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -736,7 +711,7 @@
    19.137
   ],
   "glb_kb": 102,
-  "v": "febfbfef"
+  "v": "a33b3fe3"
  },
  {
   "id": "rin-knuckles",
