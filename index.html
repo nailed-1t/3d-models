@@ -170,7 +170,7 @@ const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1)+'k':String(n);
 let models=[],cat='All',current=null;
 const $=id=>document.getElementById(id);
 
-fetch('models.json').then(r=>r.json()).then(data=>{
+fetch('models.json?t='+Date.now()).then(r=>r.json()).then(data=>{
   models=data;
   buildTree(); render();
   const picks=models.filter(m=>m.category==='Weapons'&&m.tris>800&&m.tris<40000);
@@ -193,18 +193,18 @@ function render(){
   const by={name:(a,b)=>a.name.localeCompare(b.name),'tris-desc':(a,b)=>b.tris-a.tris,'tris-asc':(a,b)=>a.tris-b.tris,cat:(a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name)};
   list.sort(by[s]);
   $('count').textContent=`${list.length} of ${models.length}`;
-  $('grid').innerHTML=list.length?list.map(m=>`<button class="card" type="button" data-id="${m.id}"><img loading="lazy" src="thumbs/${m.id}.webp" alt=""><div class="meta"><div class="t">${esc(m.name)}</div><div class="s"><span class="fmt">${m.format}</span><span>${fmt(m.tris)} tris</span>${m.rigged?'<span>rigged</span>':''}</div></div></button>`).join('')
+  $('grid').innerHTML=list.length?list.map(m=>`<button class="card" type="button" data-id="${m.id}"><img loading="lazy" src="thumbs/${m.id}.webp?v=${m.v}" alt=""><div class="meta"><div class="t">${esc(m.name)}</div><div class="s"><span class="fmt">${m.format}</span><span>${fmt(m.tris)} tris</span>${m.rigged?'<span>rigged</span>':''}</div></div></button>`).join('')
     :`<p class="empty">No models match “${esc(q)}”. Try a shorter word or pick “All” in the list.</p>`;
 }
 $('grid').onclick=e=>{const c=e.target.closest('.card'); if(c) open(models.find(m=>m.id===c.dataset.id));};
 $('q').oninput=render; $('sort').onchange=render;
 
-function setSpot(m){$('spot').src=`models/${m.id}.glb`; $('spotName').textContent=m.name; $('spotName').onclick=()=>open(m);}
+function setSpot(m){$('spot').src=`models/${m.id}.glb?v=${m.v}`; $('spotName').textContent=m.name; $('spotName').onclick=()=>open(m);}
 
 function open(m){
   current=m;
   $('pName').textContent=m.name; $('pCat').textContent=m.category;
-  $('pView').src=`models/${m.id}.glb`; $('pView').poster=`thumbs/${m.id}.webp`; $('pView').alt=m.name;
+  $('pView').src=`models/${m.id}.glb?v=${m.v}`; $('pView').poster=`thumbs/${m.id}.webp?v=${m.v}`; $('pView').alt=m.name;
   const d=m.dims.map(v=>v.toFixed(2)).join(' × ');
   const chips=a=>a.length?`<div class="chips">${a.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`:'none';
   $('pStats').innerHTML=`
