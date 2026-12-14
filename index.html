@@ -154,12 +154,9 @@ main > *{position:relative;z-index:1}
     <div><h3 id="pName"></h3><div class="cat" id="pCat"></div></div>
     <button class="close" id="pClose" type="button">Close</button>
   </header>
-  <model-viewer id="pView" camera-controls shadow-intensity="1" exposure="1.05" environment-image="neutral" touch-action="pan-y" alt=""></model-viewer>
+  <model-viewer id="pView" oncontextmenu="return false" camera-controls shadow-intensity="1" exposure="1.05" environment-image="neutral" touch-action="pan-y" alt=""></model-viewer>
   <div class="body">
     <dl id="pStats"></dl>
-    <div class="actions">
-      <a class="btn primary" id="pGlb" download>Download GLB</a>
-    </div>
   </div>
 </aside>
 
@@ -211,7 +208,6 @@ function open(m){
     <dt>Vertices</dt><dd>${m.verts.toLocaleString()}</dd>
     <dt>Mesh objects</dt><dd>${m.objects}</dd>
     <dt>Textures</dt><dd>${chips(m.textures)}</dd>`;
-  $('pGlb').href=`models/${m.id}.glb`; $('pGlb').setAttribute('download',m.id+'.glb');
   $('props').dataset.open=true; $('scrim').dataset.open=true; $('props').setAttribute('aria-hidden','false');
   document.querySelectorAll('.card').forEach(c=>c.toggleAttribute('aria-current',c.dataset.id===m.id));
   history.replaceState(null,'','#'+m.id);
