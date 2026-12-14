@@ -547,33 +547,166 @@
   "v": "2c29e35d"
  },
  {
-  "id": "furioso-replica",
-  "name": "furioso replica",
+  "id": "furioso-greatsword",
+  "name": "furioso greatsword",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
   "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
-  "tris": 66716,
-  "verts": 33768,
-  "objects": 58,
+  "tris": 42156,
+  "verts": 21121,
+  "objects": 31,
+  "materials": [],
+  "textures": [],
+  "rigged": false,
+  "animations": 0,
+  "dims": [
+   2.808,
+   0.334,
+   0.523
+  ],
+  "glb_kb": 1152,
+  "v": "5141ffeb"
+ },
+ {
+  "id": "furioso-mace",
+  "name": "furioso mace",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 3622,
+  "verts": 4489,
+  "objects": 5,
+  "materials": [
+   "Material.012"
+  ],
+  "textures": [],
+  "rigged": false,
+  "animations": 0,
+  "dims": [
+   0.305,
+   0.307,
+   1.739
+  ],
+  "glb_kb": 166,
+  "v": "ccdd9876"
+ },
+ {
+  "id": "furioso-shotgun",
+  "name": "furioso shotgun",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 10886,
+  "verts": 5562,
+  "objects": 8,
+  "materials": [],
+  "textures": [],
+  "rigged": false,
+  "animations": 1,
+  "dims": [
+   1.752,
+   0.138,
+   0.261
+  ],
+  "glb_kb": 316,
+  "v": "df0dba09"
+ },
+ {
+  "id": "furioso-axe",
+  "name": "furioso axe",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 5946,
+  "verts": 6459,
+  "objects": 5,
   "materials": [
    "Material.002",
    "Material.004",
    "Material.005",
    "Material.007",
-   "Material.008",
-   "Material.012"
+   "Material.008"
   ],
   "textures": [],
   "rigged": false,
-  "animations": 1,
+  "animations": 0,
   "dims": [
-   3.141,
-   0.334,
-   2.317
+   0.545,
+   0.092,
+   1.404
   ],
-  "glb_kb": 2714,
-  "v": "86f7f9d4"
+  "glb_kb": 242,
+  "v": "1ccd4517"
+ },
+ {
+  "id": "furioso-sword-1",
+  "name": "furioso sword 1",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 2042,
+  "verts": 1050,
+  "objects": 5,
+  "materials": [],
+  "textures": [],
+  "rigged": false,
+  "animations": 0,
+  "dims": [
+   1.9,
+   0.137,
+   0.137
+  ],
+  "glb_kb": 82,
+  "v": "845137f4"
+ },
+ {
+  "id": "furioso-sword-2",
+  "name": "furioso sword 2",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 1032,
+  "verts": 522,
+  "objects": 3,
+  "materials": [],
+  "textures": [],
+  "rigged": false,
+  "animations": 0,
+  "dims": [
+   1.688,
+   0.101,
+   0.202
+  ],
+  "glb_kb": 50,
+  "v": "0dd50c74"
+ },
+ {
+  "id": "furioso-sword-3",
+  "name": "furioso sword 3",
+  "category": "Weapons",
+  "file": "furioso replica.blend",
+  "format": "BLEND",
+  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
+  "tris": 1032,
+  "verts": 522,
+  "objects": 1,
+  "materials": [],
+  "textures": [],
+  "rigged": false,
+  "animations": 0,
+  "dims": [
+   1.688,
+   0.101,
+   0.202
+  ],
+  "glb_kb": 49,
+  "v": "330314c1"
  },
  {
   "id": "mace1",
