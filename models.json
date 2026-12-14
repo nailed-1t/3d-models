@@ -24,27 +24,6 @@
   "glb_kb": 349
  },
  {
-  "id": "scout-scrin-unit",
-  "name": "scout scrin unit",
-  "category": "Characters & Creatures",
-  "file": "scout_scrin_unit.fbx",
-  "format": "FBX",
-  "source": "Downloads/3D & Textures/scout_scrin_unit.fbx",
-  "tris": 592,
-  "verts": 328,
-  "objects": 1,
-  "materials": [],
-  "textures": [],
-  "rigged": true,
-  "animations": 0,
-  "dims": [
-   0.709,
-   0.69,
-   0.835
-  ],
-  "glb_kb": 94
- },
- {
   "id": "larry-the-skeleton-2",
   "name": "larry the skeleton 2",
   "category": "Characters & Creatures",
@@ -394,32 +373,6 @@
    0.827
   ],
   "glb_kb": 69
- },
- {
-  "id": "sickle",
-  "name": "sickle",
-  "category": "Weapons",
-  "file": "sickle.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/sickle.blend",
-  "tris": 438,
-  "verts": 223,
-  "objects": 2,
-  "materials": [
-   "Material.001",
-   "Material.002"
-  ],
-  "textures": [
-   "wood_table_001_diff_4k.jpg"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.037,
-   0.46,
-   0.777
-  ],
-  "glb_kb": 256
  },
  {
   "id": "sniper",
