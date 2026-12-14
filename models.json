@@ -390,38 +390,6 @@
   "glb_kb": 1056
  },
  {
-  "id": "sun-cross",
-  "name": "sun cross",
-  "category": "Environments & Maps",
-  "file": "sun cross.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/sun cross.blend",
-  "tris": 36052,
-  "verts": 18214,
-  "objects": 12,
-  "materials": [
-   "Material.001",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007"
-  ],
-  "textures": [
-   "painted_concrete_02_diff_4k.jpg",
-   "wood_table_001_diff_4k.jpg"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   15.254,
-   15.254,
-   54.914
-  ],
-  "glb_kb": 1147
- },
- {
   "id": "tentacle-monster",
   "name": "tentacle monster",
   "category": "Characters & Creatures",
