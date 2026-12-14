@@ -687,28 +687,6 @@
   "v": "9e561c11"
  },
  {
-  "id": "furioso-sword-3",
-  "name": "furioso sword 3",
-  "category": "Weapons",
-  "file": "furioso replica.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
-  "tris": 1032,
-  "verts": 522,
-  "objects": 1,
-  "materials": [],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.688,
-   0.101,
-   0.202
-  ],
-  "glb_kb": 49,
-  "v": "c611d967"
- },
- {
   "id": "mace1",
   "name": "mace1",
   "category": "Weapons",
