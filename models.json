@@ -5,22 +5,10 @@
   "category": "Weapons",
   "file": "final sword.blend",
   "format": "BLEND",
-  "source": "Downloads/3D & Textures/final sword.blend",
   "tris": 5188,
   "verts": 2628,
   "objects": 1,
-  "materials": [
-   "Material.001",
-   "Material.004"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.317,
-   0.083,
-   3.835
-  ],
   "glb_kb": 349,
   "v": "fee84810"
  },
@@ -30,21 +18,10 @@
   "category": "Characters & Creatures",
   "file": "larry the skeleton 2.fbx",
   "format": "FBX",
-  "source": "Desktop/3D Work/Models/larry the skeleton 2.fbx",
   "tris": 33325,
   "verts": 17212,
   "objects": 20,
-  "materials": [
-   "Humam_Skeleton_M"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.762,
-   6.648,
-   12.404
-  ],
   "glb_kb": 759,
   "v": "db561af5"
  },
@@ -54,19 +31,10 @@
   "category": "Props & Accessories",
   "file": "low polly tree.fbx",
   "format": "FBX",
-  "source": "Desktop/3D Work/Models/low polly tree.fbx",
   "tris": 528,
   "verts": 276,
   "objects": 2,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   7.457,
-   6.181,
-   11.966
-  ],
   "glb_kb": 18,
   "v": "14474e76"
  },
@@ -76,22 +44,11 @@
   "category": "Props & Accessories",
   "file": "pillow.fbx",
   "format": "FBX",
-  "source": "Desktop/3D Work/Models/pillow.fbx",
   "tris": 1964,
   "verts": 992,
   "objects": 1,
-  "materials": [
-   "Material.002"
-  ],
   "textures": [
    "Plane Base Color.001"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.698,
-   1.121,
-   2.698
   ],
   "glb_kb": 81,
   "v": "39f41800"
@@ -102,32 +59,9 @@
   "category": "Weapons",
   "file": "90s hammer.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/90s hammer.blend",
   "tris": 24800,
   "verts": 13633,
   "objects": 24,
-  "materials": [
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007",
-   "Material.008",
-   "Material.010",
-   "Material.011",
-   "Material.012",
-   "Material.013",
-   "Material.015",
-   "Material.016",
-   "Material.017",
-   "Material.018",
-   "Material.019",
-   "Material.020",
-   "Material.021",
-   "Material.022",
-   "Material.023"
-  ],
   "textures": [
    "concrete_floor_worn_001_diff_4k.jpg",
    "rubber_tiles_diff_4k.jpg",
@@ -135,13 +69,6 @@
    "rust_coarse_01_diff_4k.jpg.001",
    "snow_field_aerial_col_4k.jpg",
    "velour_velvet_diff_4k.jpg"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.905,
-   2.713,
-   5.11
   ],
   "glb_kb": 1995,
   "v": "9aa257d8"
@@ -152,47 +79,10 @@
   "category": "Weapons",
   "file": "blender _relover_1.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/blender _relover_1.blend",
   "tris": 7602,
   "verts": 3866,
   "objects": 16,
-  "materials": [
-   "Material",
-   "Material.001",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.007",
-   "Material.008",
-   "Material.009",
-   "Material.010",
-   "Material.014",
-   "Material.015",
-   "Material.016",
-   "Material.017",
-   "Material.018",
-   "Material.019",
-   "Material.020",
-   "Material.021",
-   "Material.022",
-   "Material.023",
-   "Material.024",
-   "Material.025",
-   "Material.026",
-   "Material.027",
-   "Material.028",
-   "Material.029",
-   "Material.030",
-   "Material.031"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   3.327,
-   0.426,
-   1.49
-  ],
   "glb_kb": 235,
   "v": "51243dd6"
  },
@@ -202,19 +92,10 @@
   "category": "Weapons",
   "file": "dagger model for sam.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/dagger model for sam.blend",
   "tris": 4238,
   "verts": 2173,
   "objects": 5,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.568,
-   0.199,
-   3.26
-  ],
   "glb_kb": 101,
   "v": "ad46f6ba"
  },
@@ -224,19 +105,10 @@
   "category": "Environments & Maps",
   "file": "game assests.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/game assests.blend",
   "tris": 27843,
   "verts": 14435,
   "objects": 80,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 2,
-  "dims": [
-   35.575,
-   207.153,
-   18.3
-  ],
   "glb_kb": 936,
   "v": "3fba80b4"
  },
@@ -246,28 +118,11 @@
   "category": "Weapons",
   "file": "greathammer remodel.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/greathammer remodel.blend",
   "tris": 15248,
   "verts": 7869,
   "objects": 7,
-  "materials": [
-   "Material",
-   "Material.001",
-   "Material.004",
-   "Material.006",
-   "Material.008",
-   "Material.009",
-   "Material.010"
-  ],
   "textures": [
    "greathammer.png (baked)"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   5.343,
-   2.509,
-   7.572
   ],
   "glb_kb": 2247,
   "v": "ee8e48bd"
@@ -278,30 +133,10 @@
   "category": "Weapons",
   "file": "katana man or something demon slayer.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/katana man or something demon slayer.blend",
   "tris": 2818,
   "verts": 1534,
   "objects": 2,
-  "materials": [
-   "Material.001",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007",
-   "gold",
-   "gold.001",
-   "tris"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.367,
-   0.148,
-   1.711
-  ],
   "glb_kb": 218,
   "v": "07cc460b"
  },
@@ -311,24 +146,11 @@
   "category": "Props & Accessories",
   "file": "mage hat.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/mage hat.blend",
   "tris": 5564,
   "verts": 2652,
   "objects": 4,
-  "materials": [
-   "Material.002",
-   "Material.003",
-   "Material.005"
-  ],
   "textures": [
    "velour_velvet_diff_4k.jpg"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.679,
-   2.679,
-   2.019
   ],
   "glb_kb": 369,
   "v": "4eca34a9"
@@ -339,27 +161,10 @@
   "category": "Weapons",
   "file": "sniper.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/sniper.blend",
   "tris": 6670,
   "verts": 3505,
   "objects": 8,
-  "materials": [
-   "Material",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   4.877,
-   0.202,
-   1.121
-  ],
   "glb_kb": 1056,
   "v": "fc9730e7"
  },
@@ -369,19 +174,10 @@
   "category": "Characters & Creatures",
   "file": "tentacle monster.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/tentacle monster.blend",
   "tris": 10604,
   "verts": 5502,
   "objects": 14,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   9.856,
-   9.856,
-   16.395
-  ],
   "glb_kb": 271,
   "v": "49aa918a"
  },
@@ -391,19 +187,10 @@
   "category": "Weapons",
   "file": "the lord hong lu.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/the lord hong lu.blend",
   "tris": 13426,
   "verts": 6853,
   "objects": 20,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.555,
-   0.342,
-   4.927
-  ],
   "glb_kb": 328,
   "v": "d0ac9c12"
  },
@@ -413,19 +200,10 @@
   "category": "Weapons",
   "file": "weapon kit .blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/weapon kit .blend",
   "tris": 1852,
   "verts": 932,
   "objects": 7,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.001,
-   1.046,
-   4.44
-  ],
   "glb_kb": 54,
   "v": "9908297e"
  },
@@ -435,19 +213,10 @@
   "category": "Weapons",
   "file": "smg.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/blender-mcp-main/smg.blend",
   "tris": 17554,
   "verts": 8677,
   "objects": 14,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 1,
-  "dims": [
-   4.422,
-   0.429,
-   2.424
-  ],
   "glb_kb": 564,
   "v": "595dcccf"
  },
@@ -457,22 +226,11 @@
   "category": "Weapons",
   "file": "ERM.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/ERM.blend",
   "tris": 4110,
   "verts": 2232,
   "objects": 1,
-  "materials": [
-   "silly"
-  ],
   "textures": [
    "silly"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.958,
-   0.238,
-   6.054
   ],
   "glb_kb": 212,
   "v": "893c4c3a"
@@ -483,22 +241,11 @@
   "category": "Weapons",
   "file": "GREMLIN WITH ZA HAMMER AND ZA NAIL.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/GREMLIN WITH ZA HAMMER AND ZA NAIL.blend",
   "tris": 4564,
   "verts": 2597,
   "objects": 1,
-  "materials": [
-   "Material.003"
-  ],
   "textures": [
    "THE HAMMER TEXTURE1.png"
-  ],
-  "rigged": false,
-  "animations": 2,
-  "dims": [
-   2.5,
-   0.741,
-   4.015
   ],
   "glb_kb": 372,
   "v": "d372b493"
@@ -509,40 +256,10 @@
   "category": "Weapons",
   "file": "crossbow.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/crossbow.blend",
   "tris": 4812,
   "verts": 2513,
   "objects": 11,
-  "materials": [
-   "Material",
-   "Material.001",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007",
-   "Material.008",
-   "Material.009",
-   "Material.010",
-   "Material.011",
-   "Material.012",
-   "Material.013",
-   "Material.014",
-   "Material.015",
-   "Material.016",
-   "Material.017"
-  ],
-  "textures": [
-   "crossbow re/retexture"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   4.549,
-   3.307,
-   0.93
-  ],
+  "textures": [],
   "glb_kb": 157,
   "v": "2c29e35d"
  },
@@ -552,19 +269,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 42156,
   "verts": 21121,
   "objects": 31,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.808,
-   0.334,
-   0.523
-  ],
   "glb_kb": 1152,
   "v": "6c7fe46d"
  },
@@ -574,21 +282,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 3622,
   "verts": 4489,
   "objects": 5,
-  "materials": [
-   "Material.012"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.305,
-   0.307,
-   1.739
-  ],
   "glb_kb": 166,
   "v": "49e148c2"
  },
@@ -598,19 +295,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 10886,
   "verts": 5562,
   "objects": 8,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 1,
-  "dims": [
-   1.752,
-   0.138,
-   0.261
-  ],
   "glb_kb": 316,
   "v": "75a319ba"
  },
@@ -620,25 +308,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 5946,
   "verts": 6459,
   "objects": 5,
-  "materials": [
-   "Material.002",
-   "Material.004",
-   "Material.005",
-   "Material.007",
-   "Material.008"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.545,
-   0.092,
-   1.404
-  ],
   "glb_kb": 242,
   "v": "1ccd4517"
  },
@@ -648,19 +321,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 2042,
   "verts": 1050,
   "objects": 5,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.9,
-   0.137,
-   0.137
-  ],
   "glb_kb": 82,
   "v": "1b63f7ac"
  },
@@ -670,19 +334,10 @@
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/furioso replica.blend",
   "tris": 1032,
   "verts": 522,
   "objects": 3,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.688,
-   0.101,
-   0.202
-  ],
   "glb_kb": 50,
   "v": "9e561c11"
  },
@@ -692,19 +347,10 @@
   "category": "Weapons",
   "file": "mace1.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/mace1.blend",
   "tris": 8750,
   "verts": 4562,
   "objects": 5,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   5.958,
-   5.519,
-   23.339
-  ],
   "glb_kb": 305,
   "v": "f6d484f6"
  },
@@ -714,25 +360,10 @@
   "category": "Weapons",
   "file": "rin axe.fbx",
   "format": "FBX",
-  "source": "Desktop/3D Work/rin game weapons/rin axe.fbx",
   "tris": 5946,
   "verts": 3061,
   "objects": 5,
-  "materials": [
-   "Material.002",
-   "Material.004",
-   "Material.005",
-   "Material.007",
-   "Material.008"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.545,
-   0.092,
-   1.404
-  ],
   "glb_kb": 242,
   "v": "65b2882a"
  },
@@ -742,21 +373,10 @@
   "category": "Weapons",
   "file": "rin greathammer.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/rin greathammer.blend",
   "tris": 3443,
   "verts": 1801,
   "objects": 12,
-  "materials": [
-   "HammerTex"
-  ],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   3.729,
-   7.803,
-   19.137
-  ],
   "glb_kb": 102,
   "v": "eb549fa8"
  },
@@ -766,19 +386,10 @@
   "category": "Weapons",
   "file": "rin knuckles.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/rin knuckles.blend",
   "tris": 2160,
   "verts": 1066,
   "objects": 1,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   3.091,
-   0.157,
-   1.638
-  ],
   "glb_kb": 47,
   "v": "b7ada9f8"
  },
@@ -788,19 +399,10 @@
   "category": "Weapons",
   "file": "rin spear.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/rin spear.blend",
   "tris": 4680,
   "verts": 2690,
   "objects": 8,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   1.251,
-   0.328,
-   8.367
-  ],
   "glb_kb": 145,
   "v": "bee4922a"
  },
@@ -810,35 +412,13 @@
   "category": "Characters & Creatures",
   "file": "speed thing.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/speed thing.blend",
   "tris": 4298,
   "verts": 2327,
   "objects": 12,
-  "materials": [
-   "Empty",
-   "Material",
-   "Material.001",
-   "Material.002",
-   "Material.003",
-   "Material.004",
-   "Material.005",
-   "Material.006",
-   "Material.007",
-   "Material.008",
-   "Material.009",
-   "Material.011"
-  ],
   "textures": [
    "Material.008 Base Color",
    "czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvam9iNjc4LTIxNS1wLWwxNjRzaXVvLnBuZw-removebg-preview.png",
    "rust_coarse_01_diff_4k.jpg"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.567,
-   0.357,
-   0.57
   ],
   "glb_kb": 1566,
   "v": "97a1ea4d"
@@ -849,22 +429,11 @@
   "category": "Characters & Creatures",
   "file": "the enemies.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/rin game weapons/the enemies.blend",
   "tris": 2498,
   "verts": 1304,
   "objects": 4,
-  "materials": [
-   "Material.004"
-  ],
   "textures": [
    "Drone_BaseColor.png"
-  ],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   4.273,
-   4.273,
-   2.521
   ],
   "glb_kb": 243,
   "v": "6108149b"
@@ -875,19 +444,10 @@
   "category": "Weapons",
   "file": "vampire sword thing.blend",
   "format": "BLEND",
-  "source": "Desktop/3D Work/vampire sword thing.blend",
   "tris": 40288,
   "verts": 20219,
   "objects": 12,
-  "materials": [],
   "textures": [],
-  "rigged": false,
-  "animations": 2,
-  "dims": [
-   4.473,
-   1.222,
-   21.95
-  ],
   "glb_kb": 1007,
   "v": "cc4aad00"
  }

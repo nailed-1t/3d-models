@@ -126,7 +126,7 @@ main > *{position:relative;z-index:1}
     <section class="hero">
       <div>
         <h2>Weapons, creatures and maps</h2>
-        <p>A working reference for my 3D models. Pick any one to spin it around, check its triangle count and materials, and see which file it lives in.</p>
+        <p>A working reference for my 3D models. Pick any one to spin it around, and check its triangle count.</p>
         <p class="spot">On the turntable: <button id="spotName" type="button"></button></p>
         <div class="axes" aria-hidden="true"><span class="x">X</span><span class="y">Y</span><span class="z">Z</span></div>
       </div>
@@ -134,7 +134,7 @@ main > *{position:relative;z-index:1}
     </section>
 
     <div class="toolbar">
-      <input id="q" type="search" placeholder="Search models, materials, files" aria-label="Search models">
+      <input id="q" type="search" placeholder="Search models" aria-label="Search models">
       <select id="sort" aria-label="Sort models">
         <option value="name">Name</option>
         <option value="tris-desc">Most triangles</option>
@@ -159,7 +159,6 @@ main > *{position:relative;z-index:1}
     <dl id="pStats"></dl>
     <div class="actions">
       <a class="btn primary" id="pGlb" download>Download GLB</a>
-      <button class="btn" id="pCopy" type="button">Copy file path</button>
     </div>
   </div>
 </aside>
@@ -176,7 +175,7 @@ fetch('models.json?t='+Date.now()).then(r=>r.json()).then(data=>{
   const picks=models.filter(m=>m.category==='Weapons'&&m.tris>800&&m.tris<40000);
   setSpot(picks[Math.floor(Math.random()*picks.length)]||models[0]);
   const tris=models.reduce((a,m)=>a+m.tris,0);
-  $('legend').innerHTML=`<b>${models.length}</b> models, <b>${fmt(tris)}</b> triangles in total. Sources: Desktop/3D Work and Downloads/3D &amp; Textures.`;
+  $('legend').innerHTML=`<b>${models.length}</b> models, <b>${fmt(tris)}</b> triangles in total.`;
   const id=location.hash.slice(1); if(id){const m=models.find(x=>x.id===id); if(m) open(m);}
 });
 
@@ -189,11 +188,11 @@ function buildTree(){
 
 function render(){
   const q=$('q').value.trim().toLowerCase(), s=$('sort').value;
-  let list=models.filter(m=>(cat==='All'||m.category===cat)&&(!q||[m.name,m.file,m.source,...m.materials,...m.textures].join(' ').toLowerCase().includes(q)));
+  let list=models.filter(m=>(cat==='All'||m.category===cat)&&(!q||[m.name,m.file,...m.textures].join(' ').toLowerCase().includes(q)));
   const by={name:(a,b)=>a.name.localeCompare(b.name),'tris-desc':(a,b)=>b.tris-a.tris,'tris-asc':(a,b)=>a.tris-b.tris,cat:(a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name)};
   list.sort(by[s]);
   $('count').textContent=`${list.length} of ${models.length}`;
-  $('grid').innerHTML=list.length?list.map(m=>`<button class="card" type="button" data-id="${m.id}"><img loading="lazy" src="thumbs/${m.id}.webp?v=${m.v}" alt=""><div class="meta"><div class="t">${esc(m.name)}</div><div class="s"><span class="fmt">${m.format}</span><span>${fmt(m.tris)} tris</span>${m.rigged?'<span>rigged</span>':''}</div></div></button>`).join('')
+  $('grid').innerHTML=list.length?list.map(m=>`<button class="card" type="button" data-id="${m.id}"><img loading="lazy" src="thumbs/${m.id}.webp?v=${m.v}" alt=""><div class="meta"><div class="t">${esc(m.name)}</div><div class="s"><span class="fmt">${m.format}</span><span>${fmt(m.tris)} tris</span></div></div></button>`).join('')
     :`<p class="empty">No models match “${esc(q)}”. Try a shorter word or pick “All” in the list.</p>`;
 }
 $('grid').onclick=e=>{const c=e.target.closest('.card'); if(c) open(models.find(m=>m.id===c.dataset.id));};
@@ -205,20 +204,14 @@ function open(m){
   current=m;
   $('pName').textContent=m.name; $('pCat').textContent=m.category;
   $('pView').src=`models/${m.id}.glb?v=${m.v}`; $('pView').poster=`thumbs/${m.id}.webp?v=${m.v}`; $('pView').alt=m.name;
-  const d=m.dims.map(v=>v.toFixed(2)).join(' × ');
   const chips=a=>a.length?`<div class="chips">${a.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`:'none';
   $('pStats').innerHTML=`
-    <dt>Source file</dt><dd>${esc(m.source)}</dd>
     <dt>Format</dt><dd>${m.format}</dd>
     <dt>Triangles</dt><dd>${m.tris.toLocaleString()}</dd>
     <dt>Vertices</dt><dd>${m.verts.toLocaleString()}</dd>
     <dt>Mesh objects</dt><dd>${m.objects}</dd>
-    <dt>Size (m)</dt><dd>${d}</dd>
-    <dt>Rig</dt><dd>${m.rigged?'Has armature':'No'}${m.animations?`, ${m.animations} action${m.animations>1?'s':''}`:''}</dd>
-    <dt>Materials</dt><dd>${chips(m.materials)}</dd>
     <dt>Textures</dt><dd>${chips(m.textures)}</dd>`;
   $('pGlb').href=`models/${m.id}.glb`; $('pGlb').setAttribute('download',m.id+'.glb');
-  $('pCopy').textContent='Copy file path';
   $('props').dataset.open=true; $('scrim').dataset.open=true; $('props').setAttribute('aria-hidden','false');
   document.querySelectorAll('.card').forEach(c=>c.toggleAttribute('aria-current',c.dataset.id===m.id));
   history.replaceState(null,'','#'+m.id);
@@ -231,7 +224,6 @@ function close(){
 }
 $('pClose').onclick=close; $('scrim').onclick=close;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('props').dataset.open==='true') close();});
-$('pCopy').onclick=()=>{navigator.clipboard.writeText(current.source.replaceAll('/','\\')).then(()=>$('pCopy').textContent='Copied');};
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 </script>
 </body>
