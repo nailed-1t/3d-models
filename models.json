@@ -677,8 +677,12 @@
   "tris": 3443,
   "verts": 1801,
   "objects": 12,
-  "materials": [],
-  "textures": [],
+  "materials": [
+   "HammerTex"
+  ],
+  "textures": [
+   "THE HAMMER TEXTURE1.png"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
