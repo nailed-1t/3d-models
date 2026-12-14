@@ -93,27 +93,6 @@
   "glb_kb": 81
  },
  {
-  "id": "train-test",
-  "name": "train test",
-  "category": "Props & Accessories",
-  "file": "train test.obj",
-  "format": "OBJ",
-  "source": "Desktop/3D Work/Models/train test.obj",
-  "tris": 26240,
-  "verts": 13112,
-  "objects": 1,
-  "materials": [],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.64,
-   0.989,
-   0.07
-  ],
-  "glb_kb": 600
- },
- {
   "id": "90s-hammer",
   "name": "90s hammer",
   "category": "Weapons",
