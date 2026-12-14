@@ -422,27 +422,6 @@
   "glb_kb": 1147
  },
  {
-  "id": "sword",
-  "name": "sword!!",
-  "category": "Weapons",
-  "file": "sword!!.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/sword!!.blend",
-  "tris": 248,
-  "verts": 119,
-  "objects": 2,
-  "materials": [],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   0.141,
-   0.358,
-   2.127
-  ],
-  "glb_kb": 12
- },
- {
   "id": "tentacle-monster",
   "name": "tentacle monster",
   "category": "Characters & Creatures",
