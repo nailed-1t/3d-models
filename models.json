@@ -1,7 +1,7 @@
 [
  {
   "id": "final-sword",
-  "name": "final sword",
+  "name": "Longsword",
   "category": "Weapons",
   "file": "final sword.blend",
   "format": "BLEND",
@@ -14,7 +14,7 @@
  },
  {
   "id": "larry-the-skeleton-2",
-  "name": "larry the skeleton 2",
+  "name": "Skeleton Banner Bearer",
   "category": "Characters & Creatures",
   "file": "larry the skeleton 2.fbx",
   "format": "FBX",
@@ -27,7 +27,7 @@
  },
  {
   "id": "low-polly-tree",
-  "name": "low polly tree",
+  "name": "Low-Poly Tree",
   "category": "Props & Accessories",
   "file": "low polly tree.fbx",
   "format": "FBX",
@@ -40,7 +40,7 @@
  },
  {
   "id": "pillow",
-  "name": "pillow",
+  "name": "Star Pillow",
   "category": "Props & Accessories",
   "file": "pillow.fbx",
   "format": "FBX",
@@ -55,7 +55,7 @@
  },
  {
   "id": "90s-hammer",
-  "name": "90s hammer",
+  "name": "90s Hammer",
   "category": "Weapons",
   "file": "90s hammer.blend",
   "format": "BLEND",
@@ -75,7 +75,7 @@
  },
  {
   "id": "blender-relover-1",
-  "name": "blender  relover 1",
+  "name": "Revolver",
   "category": "Weapons",
   "file": "blender _relover_1.blend",
   "format": "BLEND",
@@ -88,7 +88,7 @@
  },
  {
   "id": "dagger-model-for-sam",
-  "name": "dagger model for sam",
+  "name": "Curved Dagger",
   "category": "Weapons",
   "file": "dagger model for sam.blend",
   "format": "BLEND",
@@ -101,7 +101,7 @@
  },
  {
   "id": "game-assests",
-  "name": "game assests",
+  "name": "Stepping Platforms",
   "category": "Environments & Maps",
   "file": "game assests.blend",
   "format": "BLEND",
@@ -114,7 +114,7 @@
  },
  {
   "id": "greathammer-remodel",
-  "name": "greathammer remodel",
+  "name": "Spiked Greathammer",
   "category": "Weapons",
   "file": "greathammer remodel.blend",
   "format": "BLEND",
@@ -129,7 +129,7 @@
  },
  {
   "id": "katana-man-or-something-demon-slayer",
-  "name": "katana man or something demon slayer",
+  "name": "Katana and Sheath",
   "category": "Weapons",
   "file": "katana man or something demon slayer.blend",
   "format": "BLEND",
@@ -142,7 +142,7 @@
  },
  {
   "id": "mage-hat",
-  "name": "mage hat",
+  "name": "Wizard Hat",
   "category": "Props & Accessories",
   "file": "mage hat.blend",
   "format": "BLEND",
@@ -157,7 +157,7 @@
  },
  {
   "id": "sniper",
-  "name": "sniper",
+  "name": "Sniper Rifle",
   "category": "Weapons",
   "file": "sniper.blend",
   "format": "BLEND",
@@ -170,7 +170,7 @@
  },
  {
   "id": "tentacle-monster",
-  "name": "tentacle monster",
+  "name": "Tentacle Monster",
   "category": "Characters & Creatures",
   "file": "tentacle monster.blend",
   "format": "BLEND",
@@ -183,7 +183,7 @@
  },
  {
   "id": "the-lord-hong-lu",
-  "name": "the lord hong lu",
+  "name": "Glaive",
   "category": "Weapons",
   "file": "the lord hong lu.blend",
   "format": "BLEND",
@@ -196,7 +196,7 @@
  },
  {
   "id": "weapon-kit",
-  "name": "weapon kit",
+  "name": "Wrapped Sledgehammer",
   "category": "Weapons",
   "file": "weapon kit .blend",
   "format": "BLEND",
@@ -209,7 +209,7 @@
  },
  {
   "id": "smg",
-  "name": "smg",
+  "name": "Submachine Gun",
   "category": "Weapons",
   "file": "smg.blend",
   "format": "BLEND",
@@ -222,7 +222,7 @@
  },
  {
   "id": "erm",
-  "name": "ERM",
+  "name": "Scythe",
   "category": "Weapons",
   "file": "ERM.blend",
   "format": "BLEND",
@@ -237,7 +237,7 @@
  },
  {
   "id": "gremlin-with-za-hammer-and-za-nail",
-  "name": "GREMLIN WITH ZA HAMMER AND ZA NAIL",
+  "name": "Twin-Head War Hammer",
   "category": "Weapons",
   "file": "GREMLIN WITH ZA HAMMER AND ZA NAIL.blend",
   "format": "BLEND",
@@ -252,7 +252,7 @@
  },
  {
   "id": "crossbow",
-  "name": "crossbow",
+  "name": "Crossbow",
   "category": "Weapons",
   "file": "crossbow.blend",
   "format": "BLEND",
@@ -265,7 +265,7 @@
  },
  {
   "id": "furioso-greatsword",
-  "name": "furioso greatsword",
+  "name": "Mechanical Greatsword",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -278,7 +278,7 @@
  },
  {
   "id": "furioso-mace",
-  "name": "furioso mace",
+  "name": "Crystal Mace",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -291,7 +291,7 @@
  },
  {
   "id": "furioso-shotgun",
-  "name": "furioso shotgun",
+  "name": "Shotgun",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -304,7 +304,7 @@
  },
  {
   "id": "furioso-axe",
-  "name": "furioso axe",
+  "name": "Spiked Battle Axe",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -317,7 +317,7 @@
  },
  {
   "id": "furioso-sword-1",
-  "name": "furioso sword 1",
+  "name": "Straight Sword",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -330,7 +330,7 @@
  },
  {
   "id": "furioso-sword-2",
-  "name": "furioso sword 2",
+  "name": "Curved Blade",
   "category": "Weapons",
   "file": "furioso replica.blend",
   "format": "BLEND",
@@ -343,7 +343,7 @@
  },
  {
   "id": "mace1",
-  "name": "mace1",
+  "name": "Morning Star",
   "category": "Weapons",
   "file": "mace1.blend",
   "format": "BLEND",
@@ -356,7 +356,7 @@
  },
  {
   "id": "rin-axe",
-  "name": "rin axe",
+  "name": "Battle Axe",
   "category": "Weapons",
   "file": "rin axe.fbx",
   "format": "FBX",
@@ -369,7 +369,7 @@
  },
  {
   "id": "rin-greathammer",
-  "name": "rin greathammer",
+  "name": "Block Greathammer",
   "category": "Weapons",
   "file": "rin greathammer.blend",
   "format": "BLEND",
@@ -382,7 +382,7 @@
  },
  {
   "id": "rin-knuckles",
-  "name": "rin knuckles",
+  "name": "Brass Knuckles",
   "category": "Weapons",
   "file": "rin knuckles.blend",
   "format": "BLEND",
@@ -395,7 +395,7 @@
  },
  {
   "id": "rin-spear",
-  "name": "rin spear",
+  "name": "Spear",
   "category": "Weapons",
   "file": "rin spear.blend",
   "format": "BLEND",
@@ -408,7 +408,7 @@
  },
  {
   "id": "speed-thing",
-  "name": "speed thing",
+  "name": "Heart Shrine",
   "category": "Characters & Creatures",
   "file": "speed thing.blend",
   "format": "BLEND",
@@ -425,7 +425,7 @@
  },
  {
   "id": "the-enemies",
-  "name": "the enemies",
+  "name": "Spider Drone",
   "category": "Characters & Creatures",
   "file": "the enemies.blend",
   "format": "BLEND",
@@ -440,7 +440,7 @@
  },
  {
   "id": "vampire-sword-thing",
-  "name": "vampire sword thing",
+  "name": "Vampire Sword",
   "category": "Weapons",
   "file": "vampire sword thing.blend",
   "format": "BLEND",
