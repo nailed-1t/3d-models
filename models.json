@@ -556,7 +556,9 @@
   "materials": [
    "Material.003"
   ],
-  "textures": [],
+  "textures": [
+   "THE HAMMER TEXTURE1.png"
+  ],
   "rigged": false,
   "animations": 2,
   "dims": [
@@ -565,7 +567,7 @@
    4.015
   ],
   "glb_kb": 372,
-  "v": "aa8831b1"
+  "v": "5153244c"
  },
  {
   "id": "crossbow",
