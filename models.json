@@ -503,7 +503,9 @@
   "materials": [
    "Material.008"
   ],
-  "textures": [],
+  "textures": [
+   "rapture"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -511,7 +513,7 @@
    0.851,
    8.826
   ],
-  "glb_kb": 139
+  "glb_kb": 207
  },
  {
   "id": "90s-hammer",
@@ -545,7 +547,14 @@
    "Material.022",
    "Material.023"
   ],
-  "textures": [],
+  "textures": [
+   "concrete_floor_worn_001_diff_4k.jpg",
+   "rubber_tiles_diff_4k.jpg",
+   "rust_coarse_01_diff_4k.jpg",
+   "rust_coarse_01_diff_4k.jpg.001",
+   "snow_field_aerial_col_4k.jpg",
+   "velour_velvet_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -553,7 +562,7 @@
    2.713,
    5.11
   ],
-  "glb_kb": 902
+  "glb_kb": 1995
  },
  {
   "id": "limbus-comapny",
@@ -619,7 +628,12 @@
    "Material.003",
    "Material.004"
   ],
-  "textures": [],
+  "textures": [
+   "plastered_stone_wall_diff_4k.jpg",
+   "rubber_tiles_diff_1k.jpg",
+   "rust_coarse_01_diff_4k.jpg",
+   "velour_velvet_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -627,7 +641,7 @@
    14.582,
    1.666
   ],
-  "glb_kb": 108
+  "glb_kb": 837
  },
  {
   "id": "axenonbackup",
@@ -694,7 +708,10 @@
    "Material.034",
    "Material.035"
   ],
-  "textures": [],
+  "textures": [
+   "Clothedr61_diff.png",
+   "Clothedr61_diff.png.001"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -702,7 +719,7 @@
    1.942,
    7.525
   ],
-  "glb_kb": 190
+  "glb_kb": 357
  },
  {
   "id": "blender-isnt-black-magic",
@@ -987,7 +1004,10 @@
   ],
   "textures": [
    "Image_0",
-   "floor_tiles_08_diff_4k.jpg"
+   "floor_tiles_08_diff_4k.jpg",
+   "rusty_metal_05_diff_4k.jpg",
+   "snow_field_aerial_col_4k.jpg",
+   "wood_table_001_diff_4k.jpg"
   ],
   "rigged": false,
   "animations": 0,
@@ -996,7 +1016,7 @@
    362.099,
    362.099
   ],
-  "glb_kb": 1336
+  "glb_kb": 2238
  },
  {
   "id": "deepwoken-thang",
@@ -1079,7 +1099,9 @@
    "Material.001",
    "Material_0"
   ],
-  "textures": [],
+  "textures": [
+   "hat"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1087,7 +1109,7 @@
    3.068,
    1.573
   ],
-  "glb_kb": 56
+  "glb_kb": 176
  },
  {
   "id": "fuckass-orb",
@@ -1227,7 +1249,9 @@
    "Material.001",
    "Material.002"
   ],
-  "textures": [],
+  "textures": [
+   "velour_velvet_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1235,7 +1259,7 @@
    1.349,
    1.184
   ],
-  "glb_kb": 312
+  "glb_kb": 519
  },
  {
   "id": "holy-shit-1-decent-model",
@@ -1324,7 +1348,9 @@
    "Rig1Mtl.004",
    "Rig1Mtl.005"
   ],
-  "textures": [],
+  "textures": [
+   "concrete_floor_worn_001_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1332,7 +1358,7 @@
    15.125,
    10.569
   ],
-  "glb_kb": 1288
+  "glb_kb": 1427
  },
  {
   "id": "jail",
@@ -1398,7 +1424,17 @@
    "table.007",
    "table.008"
   ],
-  "textures": [],
+  "textures": [
+   "wood_table_001_diff_4k.jpg",
+   "wood_table_001_diff_4k.jpg.001",
+   "wood_table_001_diff_4k.jpg.002",
+   "wood_table_001_diff_4k.jpg.003",
+   "wood_table_001_diff_4k.jpg.004",
+   "wood_table_001_diff_4k.jpg.005",
+   "wood_table_001_diff_4k.jpg.006",
+   "wood_table_001_diff_4k.jpg.007",
+   "wood_table_001_diff_4k.jpg.008"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1406,7 +1442,7 @@
    287.114,
    250.566
   ],
-  "glb_kb": 1878
+  "glb_kb": 2104
  },
  {
   "id": "jaket",
@@ -1456,7 +1492,8 @@
    "tris"
   ],
   "textures": [
-   "gold.001 Base Color"
+   "gold.001 Base Color",
+   "lightning_pattern.png"
   ],
   "rigged": false,
   "animations": 0,
@@ -1465,7 +1502,7 @@
    0.148,
    1.711
   ],
-  "glb_kb": 205
+  "glb_kb": 218
  },
  {
   "id": "lava",
@@ -1550,7 +1587,9 @@
    "Material.003",
    "Material.005"
   ],
-  "textures": [],
+  "textures": [
+   "velour_velvet_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1558,7 +1597,7 @@
    2.679,
    2.019
   ],
-  "glb_kb": 161
+  "glb_kb": 369
  },
  {
   "id": "moonseye",
@@ -1803,7 +1842,9 @@
    "Material.001",
    "Material.002"
   ],
-  "textures": [],
+  "textures": [
+   "wood_table_001_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1811,7 +1852,7 @@
    0.46,
    0.777
   ],
-  "glb_kb": 30
+  "glb_kb": 256
  },
  {
   "id": "sniper",
@@ -1833,8 +1874,12 @@
    "Material.007"
   ],
   "textures": [
+   "brown_leather_albedo_4k.jpg",
+   "concrete_floor_worn_001_diff_4k.jpg",
    "lane A.2",
-   "sniper"
+   "rust_coarse_01_diff_4k.jpg",
+   "sniper",
+   "velour_velvet_diff_4k.jpg"
   ],
   "rigged": false,
   "animations": 0,
@@ -1843,7 +1888,7 @@
    0.202,
    1.121
   ],
-  "glb_kb": 232
+  "glb_kb": 1056
  },
  {
   "id": "something-i-dunno",
@@ -1861,7 +1906,11 @@
    "nope",
    "walll"
   ],
-  "textures": [],
+  "textures": [
+   "on top",
+   "the wall",
+   "wood"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -1869,7 +1918,7 @@
    2.494,
    11.72
   ],
-  "glb_kb": 57
+  "glb_kb": 149
  },
  {
   "id": "spear-of-doom-and-death",
@@ -1961,7 +2010,15 @@
    "Material.012",
    "stone man"
   ],
-  "textures": [],
+  "textures": [
+   "brown_leather_albedo_1k.jpg",
+   "coral_fort_wall_03_diff_4k.jpg.001",
+   "rocks_ground_02_col_4k.jpg",
+   "rubber_tiles_diff_1k.jpg",
+   "rust_coarse_01_diff_4k.jpg.001",
+   "rust_coarse_01_diff_4k.jpg.002",
+   "wood_table_001_diff_4k.jpg"
+  ],
   "rigged": true,
   "animations": 30,
   "dims": [
@@ -1969,7 +2026,7 @@
    153.408,
    113.89
   ],
-  "glb_kb": 2492
+  "glb_kb": 4053
  },
  {
   "id": "sun-cross",
@@ -1991,7 +2048,8 @@
    "Material.007"
   ],
   "textures": [
-   "painted_concrete_02_diff_4k.jpg"
+   "painted_concrete_02_diff_4k.jpg",
+   "wood_table_001_diff_4k.jpg"
   ],
   "rigged": false,
   "animations": 0,
@@ -2000,7 +2058,7 @@
    15.254,
    54.914
   ],
-  "glb_kb": 921
+  "glb_kb": 1147
  },
  {
   "id": "sword",
@@ -2188,7 +2246,10 @@
    "Rig1Mtl"
   ],
   "textures": [
-   "Rig1_diff.png"
+   "District_of_Commerce.webp",
+   "Primadon_Reskin.webp",
+   "Rig1_diff.png",
+   "wood_table_001_diff_4k.jpg"
   ],
   "rigged": false,
   "animations": 0,
@@ -2197,7 +2258,7 @@
    37.522,
    55.054
   ],
-  "glb_kb": 393
+  "glb_kb": 666
  },
  {
   "id": "chains",
@@ -2519,7 +2580,12 @@
    "Material.008",
    "Material.012"
   ],
-  "textures": [],
+  "textures": [
+   "brown_leather_albedo_1k.jpg",
+   "brown_leather_albedo_1k.jpg.002",
+   "plastered_stone_wall_diff_4k.jpg",
+   "wood_table_001_diff_4k.jpg"
+  ],
   "rigged": false,
   "animations": 1,
   "dims": [
@@ -2527,7 +2593,7 @@
    0.334,
    2.317
   ],
-  "glb_kb": 2060
+  "glb_kb": 2714
  },
  {
   "id": "game-map",
@@ -2749,7 +2815,9 @@
    "Material.011"
   ],
   "textures": [
-   "Material.008 Base Color"
+   "Material.008 Base Color",
+   "czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvam9iNjc4LTIxNS1wLWwxNjRzaXVvLnBuZw-removebg-preview.png",
+   "rust_coarse_01_diff_4k.jpg"
   ],
   "rigged": false,
   "animations": 0,
@@ -2758,7 +2826,7 @@
    0.357,
    0.57
   ],
-  "glb_kb": 1107
+  "glb_kb": 1566
  },
  {
   "id": "the-enemies",
