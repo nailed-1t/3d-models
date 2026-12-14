@@ -283,7 +283,9 @@
    "Material.009",
    "Material.010"
   ],
-  "textures": [],
+  "textures": [
+   "greathammer.png (baked)"
+  ],
   "rigged": false,
   "animations": 0,
   "dims": [
@@ -291,8 +293,8 @@
    2.509,
    7.572
   ],
-  "glb_kb": 589,
-  "v": "6645d883"
+  "glb_kb": 2247,
+  "v": "ee8e48bd"
  },
  {
   "id": "katana-man-or-something-demon-slayer",
@@ -356,28 +358,6 @@
   "v": "ce3bca16"
  },
  {
-  "id": "shi-gun",
-  "name": "shi gun",
-  "category": "Weapons",
-  "file": "shi gun.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/shi gun.blend",
-  "tris": 1968,
-  "verts": 992,
-  "objects": 5,
-  "materials": [],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   4.785,
-   0.318,
-   0.827
-  ],
-  "glb_kb": 69,
-  "v": "704445fc"
- },
- {
   "id": "sniper",
   "name": "sniper",
   "category": "Weapons",
@@ -405,7 +385,7 @@
    1.121
   ],
   "glb_kb": 1056,
-  "v": "b37c274b"
+  "v": "fc9730e7"
  },
  {
   "id": "tentacle-monster",
