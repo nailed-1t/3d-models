@@ -432,28 +432,6 @@
   "v": "8d10dd9c"
  },
  {
-  "id": "water-fouintian",
-  "name": "water fouintian",
-  "category": "Environments & Maps",
-  "file": "water fouintian.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/water fouintian.blend",
-  "tris": 28490,
-  "verts": 13938,
-  "objects": 2,
-  "materials": [],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   26.142,
-   26.142,
-   5.61
-  ],
-  "glb_kb": 604,
-  "v": "a759a291"
- },
- {
   "id": "weapon-kit",
   "name": "weapon kit",
   "category": "Weapons",
