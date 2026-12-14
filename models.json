@@ -219,30 +219,6 @@
   "v": "dc52cc25"
  },
  {
-  "id": "dihlock",
-  "name": "dihlock",
-  "category": "Props & Accessories",
-  "file": "dihlock.blend",
-  "format": "BLEND",
-  "source": "Desktop/3D Work/blender saves/dihlock.blend",
-  "tris": 7744,
-  "verts": 3825,
-  "objects": 6,
-  "materials": [
-   "Material.002"
-  ],
-  "textures": [],
-  "rigged": false,
-  "animations": 0,
-  "dims": [
-   2.698,
-   7.18,
-   3.769
-  ],
-  "glb_kb": 225,
-  "v": "fc1a88ea"
- },
- {
   "id": "game-assests",
   "name": "game assests",
   "category": "Environments & Maps",
